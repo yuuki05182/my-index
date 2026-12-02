@@ -140,10 +140,10 @@
     "confirmed": true
   },
   {
-    "date": "2026-11-30",
-    "value": NaN,
-    "diff": NaN,
-    "percent": NaN,
+    "date": "2026-12-02",
+    "value": 18457.24,
+    "diff": 202.23,
+    "percent": 1.11,
     "confirmed": true
   }
 ]
