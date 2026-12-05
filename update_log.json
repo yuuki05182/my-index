@@ -141,9 +141,9 @@
   },
   {
     "date": "2026-12-04",
-    "value": NaN,
-    "diff": NaN,
-    "percent": NaN,
+    "value": 17711.13,
+    "diff": -50.21,
+    "percent": -0.28,
     "confirmed": true
   }
 ]
