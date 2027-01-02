@@ -138,5 +138,12 @@
     "diff": -53.54,
     "percent": -0.46,
     "confirmed": true
+  },
+  {
+    "date": "2026-12-30",
+    "value": 17582.75,
+    "diff": 111.52,
+    "percent": 0.64,
+    "confirmed": false
   }
 ]
